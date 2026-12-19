@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+!backend/.env.example
+!frontend/.env.example
+
+# Runtime data & reports (keep folder structure via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/reports/*
+!data/reports/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / React
+node_modules/
+frontend/dist/
+
+# Apache Airflow local runtime files
+backend/airflow/logs/
+backend/airflow/airflow.db
+backend/airflow/airflow.cfg
+
+# OS / Editor
+.DS_Store
+Thumbs.db

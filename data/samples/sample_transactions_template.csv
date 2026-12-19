@@ -1,0 +1,4 @@
+transaction_ref,transaction_date,customer_code,customer_name,customer_email,customer_phone,customer_city,account_number,account_type,transaction_type,amount,category,description
+TXN-2026-0001,2026-03-01,CUST-1001,Aarav Patel,aarav@example.com,9876543210,Ahmedabad,ACC-1001001,savings,deposit,55000.00,salary,Monthly salary credit
+TXN-2026-0002,2026-03-03,CUST-1001,Aarav Patel,aarav@example.com,9876543210,Ahmedabad,ACC-1001001,savings,withdrawal,12500.00,rent,Monthly apartment rent
+TXN-2026-0003,2026-03-05,CUST-1002,Diya Shah,diya@example.com,9876501234,Surat,ACC-1002001,current,deposit,82000.50,business,Client invoice payment
